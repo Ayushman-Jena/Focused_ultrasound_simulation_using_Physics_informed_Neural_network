@@ -423,7 +423,7 @@ class Transducer:
     """
 
     frequency: float = 500e3          # Hz
-    aperture: float = 30e-3           # m
+    aperture: float = 60e-3           # m
     focal_length: float = 75e-3       # m
     radius_of_curvature: float = 75e-3
     pressure: float = 1e5             # Pa
