@@ -466,7 +466,7 @@ def focused_transducer_pressure(
 
     P_complex *= (1j * k * P0) / (2 * np.pi)
 
-    return np.abs(P_complex).reshape(out_shape)
+    return P_complex.reshape(out_shape)
 
 
 # ---------------------------------------------------------------------------
